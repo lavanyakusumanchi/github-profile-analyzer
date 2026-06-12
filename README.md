@@ -176,7 +176,7 @@ Server starts on `http://localhost:3000`.
 
 The live API is hosted on **Render** with MySQL hosted on **Aiven**.
 
-**Live URL:** _<add your Render URL here after deployment>_
+**Live URL:** https://github-profile-analyzer-jngp.onrender.com
 
 ### Render config
 - Build command: `npm install`
