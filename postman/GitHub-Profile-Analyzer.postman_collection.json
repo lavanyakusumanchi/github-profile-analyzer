@@ -7,7 +7,7 @@
   "variable": [
     {
       "key": "baseUrl",
-      "value": "http://localhost:3000",
+      "value": "https://github-profile-analyzer-jngp.onrender.com",
       "type": "string"
     }
   ],
